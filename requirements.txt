@@ -1,0 +1,13 @@
+python-dotenv
+django
+pillow
+django-allauth
+requests
+django-cors-headers
+django-environ
+djangorestframework
+djangorestframework-simplejwt
+psycopg2-binary
+drf_yasg
+
+
